@@ -1,6 +1,6 @@
-# TurkeyProvinces-2026
+# TurkiyeProvinces-2026
 
-All 81 provinces and 973 districts of Turkey, ready to use as JSON or as a SQL Server script.
+All 81 provinces and 973 districts of Türkiye, ready to use as JSON or as a SQL Server script.
 
 The data reflects the administrative structure in force in 2026, including the districts created by Law No. 6360 and Law No. 6447 for the 30 metropolitan municipalities.
 
